@@ -1,0 +1,6 @@
+sim3d
+*.exe
+*.o
+*.obj
+.vscode/
+build/

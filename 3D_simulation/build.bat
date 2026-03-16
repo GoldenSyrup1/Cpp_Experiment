@@ -1,0 +1,1 @@
+g++ logic_sim.cpp main_sim.cpp "-I../raylib/include" "-L../raylib/lib" -lraylib -lopengl32 -lgdi32 -lwinmm -o 3D_SIM.exe && 3D_SIM.exe
